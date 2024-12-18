@@ -2,7 +2,6 @@ function V = CHAR_EXP_MERTON(v, parameters)
     %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
     % Returns the characteristic exponent of logprices in Merton model
     % INPUT: - parameters = parameters structure{
-    %                     - parameters.r = risk free rate
     %                     - parameters.sigma = BM vol 
     %                     - parameters.mu = jump drift
     %                     - parameters.delta = jump vol
