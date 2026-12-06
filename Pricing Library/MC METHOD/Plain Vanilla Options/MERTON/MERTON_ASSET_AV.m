@@ -33,7 +33,7 @@ function [S,SAV,ST,STAV] = MERTON_ASSET_AV(S0, r, T, sigma, lambda, muJ, deltaJ,
     
     %% Simulation
     % - Generates random nb from Poisson distribution of parameter lambda*t:
-    NT = poissrnd(lambda * T, Nsim)'; % Column Vector (thx to ')
+    NT = poissrnd(lambda * T, Nsim, 1); % Column vector: number of jumps in each simulation
 
     for i=1:Nsim
         % - Generates and orders jump times chronologically :

@@ -25,7 +25,7 @@ function [S,ST] = KOU_ASSET(S0, r, T, sigma, p, lambdap, lambdam, lambdaK, M, Ns
     drift = r - char_exp(-1i);
 
     %% Simulation
-    NT = poissrnd(lambdaK * T, Nsim)'; % Column vector of NTs for each sim
+    NT = poissrnd(lambdaK * T, Nsim, 1); % Column vector: number of jumps in each simulation
 
     X = zeros(Nsim, M + 1); Z = randn(Nsim, M);
     for i=1:Nsim

@@ -33,7 +33,7 @@ function [S,SAV,ST,STAV] = KOU_ASSET_AV(S0, r, T, sigma, p, lambdap, lambdam, la
     drift = r - char_exp(-1i);
 
     %% Simulation
-    NT = poissrnd(lambdaK * T, Nsim)'; % Column vector of NTs for each sim
+    NT = poissrnd(lambdaK * T, Nsim, 1); % Column vector: number of jumps in each simulation
     figure;
     for i=1:Nsim
         JumpTimes=sort(rand(NT(i),1) * T);
