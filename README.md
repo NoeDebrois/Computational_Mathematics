@@ -1,28 +1,37 @@
-# Computational Mathematics & Computational Finance :
-This is a repository where I put all my stuff from the course of Computational Finance, AY 2024/2025, Polytecnic University of Milan (Politecnico di Milano). In this course we learn computational methods to simulate Lévy processes and Stochastic Volatility processes, to numerically approximate solutions of PDEs, we also focus on Monte Carlo simulations, simulations based on Characteristic Function, Fourier Transform, etc.
+# Computational Finance (Politecnico di Milano, 2024/2025)
+
+My work for the *Computational Finance* course of the MSc in Mathematical Engineering (Quantitative Finance),
+Politecnico di Milano: simulation of Lévy and stochastic volatility processes, Fourier and convolution pricing,
+Monte Carlo with variance reduction, finite differences for PDEs and PIDEs, plus the Portfolio Management and
+Energy Commodities modules.
+
+> **Pricing library:** the option pricing code I built during this course (Carr–Madan, CONV, Monte Carlo and
+> PDE/PIDE under Black–Scholes, Merton, Kou, NIG and VG, with a price validation table) now has its own repository:
+> **[Levy-Option-Pricing-Matlab](https://github.com/NoeDebrois/Levy-Option-Pricing-Matlab)**.
 
 <p align="center">
-    <img src="./Summary.png" alt="drawing" width="800"/>
+    <img src="./Summary.png" alt="Course summary" width="800"/>
 </p>
 
-
 ## Content
-| Folder | What's inside ? |
-|:-------|:------------|
-|Lecture 01 - Unrealistic B&S| Two ways to show why B&S is unrealistic & why we need better models|
-|Lecture 04 - Merton & Kou Models| Simulation of jump times & Merton and Kou models for $(S_t)_t$|
-|Lecture 07 - Carr Madan (CM)| Pricing, and calibration of $\sigma$ on market data, using CM formula |
-|Lecture 08 - Monte Carlo| Some MC simulations with variance reduction techniques|
-|Lecture 09 - Monte Carlo, bis| Other MC simulations for path dependent option pricing, with variance reduction techniques|
-|Lecture 10 - FFT| Convolution methods for pricing path dependent options (extension of CM)|
-|Lecture 10 - MC American| MC simulations for American Option pricing, based on L&S article|
-|Lecture 11 - 12 - PDE BS| Finite difference on B&S PDE for pricing (Euler Explicit / Implicit & Theta Method)|
-|Lecture 13 - 14 - PDE AM & PIDE| B&S PDE for American option pricing & PIDE for pricing under Lévy|
-|Lecture 15 - 2dPDE| |
-|Lecture 16 - Heston Model| Heston model implementations for stochastic volatility (Euler & Andersen's article schemes) |
-|Tests| Just some random simulations |
-|Portfolio Management| Everything related to the $\textit{"Portfolio Management"}$ module of the CF course|
-|Financial Engineering| Financial Engineering labs|
+
+| Folder | What's inside |
+|:--|:--|
+| `Lectures/Main Course/Lecture 01 - Unrealistic B&S` | Two ways to show why Black–Scholes is unrealistic and why richer models are needed |
+| `Lectures/Main Course/Lecture 04 - Merton & Kou Models` | Simulation of jump times, Merton and Kou models |
+| `Lectures/Main Course/Lecture 07 - Carr Madan (CM)` | Carr–Madan pricing and calibration of σ on market data |
+| `Lectures/Main Course/Lecture 08 - Monte Carlo`, `Lecture 09 - Monte Carlo, bis` | Monte Carlo pricing of European and path-dependent options with variance reduction |
+| `Lectures/Main Course/Lecture 10 - FFT` | Convolution (CONV) method for path-dependent options |
+| `Lectures/Main Course/Lecture 10 - MC American` | American options by Monte Carlo (Longstaff–Schwartz) |
+| `Lectures/Main Course/Lecture 11 - 12 - PDE BS` | Finite differences on the Black–Scholes PDE: explicit, implicit Euler, θ-method |
+| `Lectures/Main Course/Lecture 13 - 14 - PDE AM & PIDE` | American options (PSOR) and PIDEs for Lévy models |
+| `Lectures/Main Course/Lecture 15 - 2DPDE` | Two-dimensional PDEs, with and without correlation |
+| `Lectures/Main Course/Lecture 16 - Heston` | Heston model: Euler and Andersen QE schemes, CIR simulation |
+| `Lectures/Financial Engineering` | Financial Engineering lab on option pricing methods |
+| `Lectures/Portfolio Management` | Portfolio Management module; group assignment on efficient frontiers, resampling and Black–Litterman (report in `ASSIGNMENT/`) |
+| `Lectures/Commodities` | Energy Commodities module; group assignment (report in `ASSIGNMENT/`) |
+| `Theory` | My handwritten notes: Lévy processes, FFT, PDEs, stochastic volatility |
+| `Simulation PDFs` | Simulation algorithms for jump diffusions, VG and NIG (annotated) |
 
 ## Portfolio Management, Ginevra Angelini
 
